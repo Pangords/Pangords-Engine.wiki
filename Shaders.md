@@ -17,6 +17,8 @@ There are currently 3 built-in shaders:
 * Unlit: Receive neither shadows, nor lighting.
 * Skybox: Shader used for Skyboxes.
 
+To load built-in shaders, see .
+
 ### **Load custom shaders**
 
 To make a custom shader, see [How to write a custom shader](https://github.com/Pangords/Pangords-Engine/wiki/Shaders#how-to-write-a-custom-shader).
