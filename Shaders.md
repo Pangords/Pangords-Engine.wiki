@@ -24,3 +24,5 @@ To make a custom shader, see [How to write a custom shader](https://github.com/P
 ### **How to write a custom shader**
 
 Pangords Engine's graphics API is OpenGL. OpenGL's shader language is GLSL (stands for Graphics Library Shader Language). GLSL is similar to C, so it should be easy to create a shader if you are familiar with it.
+
+First, create 2 `.glsl` files. One for the vertex shader and another for the fragment shader
