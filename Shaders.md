@@ -19,6 +19,6 @@ There are currently 3 built-in shaders:
 
 ### **Load custom shaders**
 
-To make a custom shader, see .
+To make a custom shader, see [How to write a custom shader](https://github.com/Pangords/Pangords-Engine/wiki/Shaders#how-to-write-a-custom-shader).
 
 ### **How to write a custom shader**
