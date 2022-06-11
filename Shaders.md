@@ -43,7 +43,7 @@ Example:
 Shader myShader = new Shader(@"D:\Dev\MyGame\MyVertexShader.glsl", @"D:\Dev\MyGame\MyFragmentShader.glsl");
 ```
 
-# **How to write a custom shader**
+# **Writing a custom shader**
 
 Pangords Engine's graphics API is OpenGL. OpenGL's shader language is GLSL (stands for Graphics Library Shader Language). GLSL is similar to C, so it should be easy to create a shader if you are familiar with it.
 
