@@ -11,4 +11,10 @@ Next, create a shader. In this case, we are going to create a lit shader (receiv
 Shader litShader = ShaderUtilities.LitShader();
 ```
 
+### Built-in shaders
+There are currently 3 built-in shaders:
+* Lit: Receives shadows and lighting.
+* Unlit: Receive neither shadows, nor lighting.
+* Skybox: Shader used for Skyboxes.
+
 
