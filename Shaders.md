@@ -1,4 +1,4 @@
-### Loading built-in shaders
+**### Loading built-in shaders**
 First, you will need to use namespace Shaders.
 
 ```c#
@@ -11,7 +11,7 @@ Next, create a shader. In this case, we are going to create a lit shader (receiv
 Shader litShader = ShaderUtilities.LitShader();
 ```
 
-### Built-in shaders
+**### Built-in shaders**
 There are currently 3 built-in shaders:
 * Lit: Receives shadows and lighting.
 * Unlit: Receive neither shadows, nor lighting.
