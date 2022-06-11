@@ -1,6 +1,14 @@
 # **What's a shader?**
 A shader is a program that determines how an object in a 3D scene should be drawn. Shaders can calculate the way an object is affected by lighting and shadows, change an object's geometry and much more.
 
+# **Built-in shaders**
+There are currently 3 built-in shaders:
+* Lit: Receives shadows and lighting.
+* Unlit: Receives neither shadows, nor lighting.
+* Skybox: Shader used for [skyboxes](https://github.com/Pangords/Pangords-Engine/wiki/Lighting#skyboxes).
+
+To load built-in shaders, see [Loading built-in shaders](https://github.com/Pangords/Pangords-Engine/wiki/Shaders#loading-built-in-shaders).
+
 # **Loading built-in shaders**
 First, you will need to use Shaders namespace.
 
@@ -13,14 +21,6 @@ Next, create a shader. In this case, we are going to create a lit shader (see [b
 ```c#
 Shader litShader = ShaderUtility.LitShader();
 ```
-
-# **Built-in shaders**
-There are currently 3 built-in shaders:
-* Lit: Receives shadows and lighting.
-* Unlit: Receives neither shadows, nor lighting.
-* Skybox: Shader used for [skyboxes](https://github.com/Pangords/Pangords-Engine/wiki/Lighting#skyboxes).
-
-To load built-in shaders, see [Loading built-in shaders](https://github.com/Pangords/Pangords-Engine/wiki/Shaders#loading-built-in-shaders).
 
 # **Loading custom shaders**
 
