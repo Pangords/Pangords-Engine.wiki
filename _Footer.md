@@ -6,3 +6,6 @@
 > * [Loading built-in shaders]()
 > * [Loading custom shaders]()
 > * [Writing a custom shader]()
+
+* [Lighting](https://github.com/Pangords/Pangords-Engine/wiki/Shaders)
+> * [Skyboxes]()
