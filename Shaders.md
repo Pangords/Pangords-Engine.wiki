@@ -5,7 +5,7 @@ First, you will need to use namespace Shaders.
 using PangordsEngine.Shaders;
 ```
 
-Next, create a shader. In this case, we are going to create a lit shader (receives lighting and shadows). To get a built-in shader, we will need to use the `ShaderUtilities` class.
+Next, create a shader. In this case, we are going to create a lit shader (see [built-in shaders](https://github.com/Pangords/Pangords-Engine/wiki/Shaders#built-in-shaders) for more information). To get a built-in shader, we will need to use the `ShaderUtilities` class.
 
 ```c#
 Shader litShader = ShaderUtilities.LitShader();
