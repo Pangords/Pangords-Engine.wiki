@@ -19,4 +19,6 @@ There are currently 3 built-in shaders:
 
 ### **Load custom shaders**
 
-To make 
+To make a custom shader, see .
+
+### **How to write a custom shader**
