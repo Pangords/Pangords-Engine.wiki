@@ -1,5 +1,5 @@
 # **What's a shader?**
-A shader is a program that determine's how an object in a 3D scene should be drawn. Shaders can calculate the way an object is affected by lighting and shadows, change an object's geometry and much more.
+A shader is a program that determines how an object in a 3D scene should be drawn. Shaders can calculate the way an object is affected by lighting and shadows, change an object's geometry and much more.
 
 # **Loading built-in shaders**
 First, you will need to use Shaders namespace.
