@@ -11,7 +11,7 @@ Next, create a shader. In this case, we are going to create a lit shader (see [b
 Shader litShader = ShaderUtility.LitShader();
 ```
 
-### **Built-in shaders**
+# **Built-in shaders**
 There are currently 3 built-in shaders:
 * Lit: Receives shadows and lighting.
 * Unlit: Receive neither shadows, nor lighting.
@@ -19,7 +19,7 @@ There are currently 3 built-in shaders:
 
 To load built-in shaders, see [Loading built-in shaders](https://github.com/Pangords/Pangords-Engine/wiki/Shaders#loading-built-in-shaders).
 
-### **Load custom shaders**
+# **Load custom shaders**
 
 To make a custom shader, see [How to write a custom shader](https://github.com/Pangords/Pangords-Engine/wiki/Shaders#how-to-write-a-custom-shader).
 
@@ -38,7 +38,7 @@ Example:
 Shader myShader = new Shader(@"D:\Dev\MyGame\MyVertexShader.glsl", @"D:\Dev\MyGame\MyFragmentShader.glsl");
 ```
 
-### **How to write a custom shader**
+# **How to write a custom shader**
 
 Pangords Engine's graphics API is OpenGL. OpenGL's shader language is GLSL (stands for Graphics Library Shader Language). GLSL is similar to C, so it should be easy to create a shader if you are familiar with it.
 
