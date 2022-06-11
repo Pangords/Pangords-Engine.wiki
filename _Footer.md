@@ -8,4 +8,4 @@
 > * [Writing a custom shader](https://github.com/Pangords/Pangords-Engine/wiki/Shaders#writing-a-custom-shader)
 
 * [Lighting](https://github.com/Pangords/Pangords-Engine/wiki/Lighting)
-> * [Skyboxes]()
+> * [Skyboxes](https://github.com/Pangords/Pangords-Engine/wiki/Lighting#skyboxes)
