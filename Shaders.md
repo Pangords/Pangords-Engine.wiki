@@ -1,4 +1,4 @@
-### **Loading built-in shaders**
+# **Loading built-in shaders**
 First, you will need to use Shaders namespace.
 
 ```c#
