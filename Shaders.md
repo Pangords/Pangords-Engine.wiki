@@ -34,6 +34,7 @@ Then, create a shader variable with `new Shader()` constructor.
 
 The constructor takes 2 parameters:
 `vertexShaderPath`: The vertex shader's path.
+
 `fragmentShaderPath`: The fragment shader's path.
 
 Example:
