@@ -15,7 +15,7 @@ Shader litShader = ShaderUtility.LitShader();
 There are currently 3 built-in shaders:
 * Lit: Receives shadows and lighting.
 * Unlit: Receives neither shadows, nor lighting.
-* Skybox: Shader used for Skyboxes.
+* Skybox: Shader used for [skyboxes](https://github.com/Pangords/Pangords-Engine/wiki/Lighting#skyboxes).
 
 To load built-in shaders, see [Loading built-in shaders](https://github.com/Pangords/Pangords-Engine/wiki/Shaders#loading-built-in-shaders).
 
