@@ -25,7 +25,16 @@ In order to load a custom shader you will need to use Shaders namespace.
 ```c#
 using PangordsEngine.Shaders;
 ```
-Then, create a shader variable and use the `ShaderUtility` class to load a custom shader with the `CustomShader()` function.
+Then, create a shader variable with `new Shader()` constructor.
+
+The constructor takes 2 parameters:
+`vertexShaderPath`: The vertex shader's path.
+`fragmentShaderPath`: The fragment shader's path.
+
+Example:
+```c#
+Shader myShader = new Shader(@"D:\Dev\MyGame\MyVertexShader.glsl", @"D:\Dev\MyGame\MyFragmentShader.glsl");
+```
 
 ### **How to write a custom shader**
 
