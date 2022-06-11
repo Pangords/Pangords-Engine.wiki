@@ -44,7 +44,7 @@ Pangords Engine's graphics API is OpenGL. OpenGL's shader language is GLSL (stan
 
 First, create 2 `.glsl` files. One for the vertex shader and another for the fragment shader.
 
-The 2 must contain the version that is written as follows:
+Both files must contain the version that is written as follows:
 
 ```glsl
 #version 330 core
